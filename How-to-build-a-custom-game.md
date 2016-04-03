@@ -5,7 +5,7 @@ The View manages the interaction with the user or the AI.
 
 The Controller manages and updates the game world.
 
-![center of block](https://github.com/Cbeed/Wurfel-Engine/blob/1.2/docs/ControllerAndView.png)
+![center of block](https://github.com/BSVogler/WurfelEngineSDK/wiki/ControllerAndView.png)
 
 The basic engine setup has two views and one controller. The engine view is in charge of game world independent things like the dev tools, game console etc. More important for your custom game is the class *GameView*. You should derive a class and use this as the view.
 
