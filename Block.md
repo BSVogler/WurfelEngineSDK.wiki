@@ -32,13 +32,11 @@ In most cases you are using game space coordinates. A list with important values
 A block has the game space dimensions 1x1x1m = 1m^3.
 
 The center of the block is in [0,0,0]. It is marked as the red dot in the picture.
-![center of block](https://github.com/Cbeed/Wurfel-Engine/blob/1.2/docs/center.png)
+![center of block](https://github.com/BSVogler/WurfelEngineSDK/wiki/center.png)
 
 ## Wrong isometric block projection
 The internet is full of wrong isometric blocks which are not 1:1:1 and more like 1 : 0.8 : 0.8.
-Wurfel Engine made the same mistake, also the project [Minecraft-Overviewer](https://github.com/overviewer/Minecraft-Overviewer/).
-
-There is an issue stating this problem. See the issue: [Issue #12](https://github.com/Cbeed/Wurfel-Engine/issues/12)
+Wurfel Engine made the same mistake in the past. Not it is fixed.
 
 ## List of Engine reserved blocks
 0 air
@@ -54,8 +52,3 @@ There is an issue stating this problem. See the issue: [Issue #12](https://githu
 8 sand
 
 9 water
-
-# Caveland
-41 cristall
-42 sulfur
-43 iron ore
