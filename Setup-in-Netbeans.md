@@ -6,21 +6,37 @@ This guides were made using Netbeans 8.
 1. Create New Project -> Java -> Java Application
 2. Choose own name and location
 3. In the project overview right click on Libraries.
-4. Add Wurfel Engine .jar or add WE as a library if you configured it before using the libraries.
+4. Add WurfelEngine.jar and the libGDX .jar files. They should be:
+    * gdx-controllers-desktop-natives.jar
+    * gdx-controllers-desktop.jar
+    * gdx-controllers.jar
+    * gdx-backend-lwjgl-natives.jar
+    * gdx-backend-lwjgl.jar
+    * gdx-natives.jar
+    * gdx.jar
 
-## Game Develoeprs + Engine Developers
-**If you want to improve the engine or change it for your needs choose this guide.**
+## Game Developers + Engine Developers
+**If you want to improve the engine or tailor it for your needs choose this guide.**
 
 The following guide creates two separate projects. One is for the engine and one is for the game.
+For bigger projects I recommend using only one project.
 ### Setup Wurfel Engine
 1. Create New Project -> Java -> Java Application
 2. Choose own name and location
 3. Right click on the new project -> Properties.
 4. Remove old source folder.
-5. "Add Folder…" then choose `<WE source directory>/source`. If you don't do this and do not choose "/source/" every tool and library gets compiled with your build. So please do this. 
-6. In the project overview: Right click on "Libraries" and add the libGDX files.
+5. "Add Folder…" then choose `<WE source directory>/src`.
+6. In the project overview: Right click on "Libraries" folder and add the libGDX files.
+They should be:
+    * gdx-controllers-desktop-natives.jar
+    * gdx-controllers-desktop.jar
+    * gdx-controllers.jar
+    * gdx-backend-lwjgl-natives.jar
+    * gdx-backend-lwjgl.jar
+    * gdx-natives.jar
+    * gdx.jar
 
 ### Setup your game
 1. Create new project.
-2. Right click on Libraries -> "Add Project…", add the Wurfel Engine project you just created.
-3. Also add "libGDX for We" again or the complete libGDX library.
+2. Right click on the Libraries folder -> "Add Project…", add the Wurfel Engine project you just created.
+3. Again add the need jar files.

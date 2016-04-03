@@ -6,11 +6,11 @@ They can be spawned to the map with the method `spawn(Point point)`
 
 ### Example
 ```java
-Enemy enemy = (Enemy) new Enemy(). spawn( new Coordinate( Controller.getMap(), 5,5,5).getPoint() );
+Enemy enemy = (Enemy) new Enemy(). spawn( new Coordinate(5,5,5).getPoint() );
 ```
 
 ## Reserved entities (v1.2)
-Entities with an id <10 are reserved by the engine.
+Entities with an id 0-9 are reserved by the engine.
 
 Here is a list of the entities currently used by the engine.
 
@@ -24,7 +24,6 @@ Here is a list of the entities currently used by the engine.
 7. not in use
 8. not in use
 9. not in use
-10. not in use
 
 ## Registering entities
 You can register entities in order to spawn them in the editor.

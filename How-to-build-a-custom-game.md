@@ -19,4 +19,4 @@ CustomGameController ctrl = new CustomGameController();
 WE.initGame(ctrl, new CustomGameView(ctrl), new CustomConfiguration());
 ```
 
-Then you can place your game code in the update and render methods.
+Then you can place your game code in the update and render methods of your custom view and controller.

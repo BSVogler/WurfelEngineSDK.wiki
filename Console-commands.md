@@ -10,10 +10,4 @@
 * help
 * newmap (generates new map)
 
------CVars
-* timespeed <float>
-* devmode <boolean>
-* limitfps <int>
-* lenormalmaprendering <boolean>
-* music <float>
-* sound <float>
+For a list of Cvars look at [[CVar]]
