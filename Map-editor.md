@@ -16,5 +16,8 @@ Selected entities can be deleted by pressing the del key.
 To change the value of a block or entity the text field below the tools can be used.
 
 # Keyboard commands
-* Q, R : move selected entity up or down
-* shift+WASD: scroll faster
+* Q, R : move selected entities up or down
+* Shift + WASD: scroll faster
+* Command + Z: undo
+* Command + Shift + Z: redo 
+* DEL: delete entities
