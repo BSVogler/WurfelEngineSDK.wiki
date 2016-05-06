@@ -1,4 +1,4 @@
-Maybe you find something about the [[architecture]] helpful.
+If you want to understand the engine the article on the [[architecture]] may be helpful.
 You can find some "how to's" in this wiki. They are linked in the navigation.
 
 If you are using NetBeans IDE you can directly skip to this guides: [[Setup in NetBeans]]
@@ -30,18 +30,17 @@ This code is similar to the one used in the class `com.BombingGames.WurfelEngine
 
   Extended explanation of this step: [[How to build a custom game]]
 
-5. Optional: Change the engine configuration by modifying [[CVars]]
+5. Optional: Change the engine configuration by modifying [[Cvars|CVar]]
 6. Optional: Make your own [[main menu]] by replacing the BasicMainMenu.
 
-## How to use it on Android
-[[Running the Wurfel Engine on Android]]
-
 ##How to use your own main menu.
-Programm your own [[main menu]] (start by extending from BasicMainMenu.class) and pass it to the engine like this:
+Programm your own [[main menu]] (start by extending from [AbstractMainMenu.html](http://wurfelengine.net/javadoc/com/bombinggames/wurfelengine/core/AbstractMainMenu.html)) and pass it to the engine like this:
 ```java
 public static void main(String[] args) {
-    WEMain.construct("Wurfelengine V" + WEMain.VERSION, args);
-    WEMain.setMainMenu(new CustomMainMenuScreen());
-    WEMain.launch();        
+    WE.setMainMenu(new CustomMainMenuScreen());
+    WE.launch("NameOfYourGame - Made with WE V" + WE.VERSION, args);  
 }
 ```
+
+## How to use it on Android (experimental)
+[[Running the Wurfel Engine on Android]]
