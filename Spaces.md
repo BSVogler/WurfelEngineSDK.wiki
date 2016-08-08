@@ -1,3 +1,5 @@
+In computer graphics several coordinate systems are used, called spaces. Here the conventions Wurfel Engine are presented.
+
 # Game
 Internal game coordinates with independent X, Y and Z. Coordinate system origin at game world origin.
 
