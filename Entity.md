@@ -1,6 +1,6 @@
-An entity is an object which is not bound to the grid.
+An entity is an object which is not bound to the grid. Entities may move around (MovableEntitiy).
 
-Entities must derive from _AbstractEntity_.
+Entities must derive from _com.bombinggames.wurfelengine.core.AbstractEntity_.
 
 They can be spawned to the map with the method `spawn(Point point)`
 
@@ -9,8 +9,11 @@ They can be spawned to the map with the method `spawn(Point point)`
 Enemy enemy = (Enemy) new Enemy(). spawn( new Coordinate(5,5,5).getPoint() );
 ```
 
-## Reserved entities (v1.2)
-Entities with an id 0-9 are reserved by the engine.
+To remove the from the game you call `dispose()`. If you just want to remove them from the map call `removeFromMap()`.
+
+## Sprites
+By default entities use sprite category 'c'.
+Sprite of entities with an id 0-9 are reserved by the engine.
 
 Here is a list of the entities currently used by the engine.
 
