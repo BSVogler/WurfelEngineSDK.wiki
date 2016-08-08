@@ -1,7 +1,7 @@
 An entity is an object which is not bound to the grid. Entities may move around (MovableEntitiy).
 
 Entities must derive from _com.bombinggames.wurfelengine.core.AbstractEntity_.
-
+![UML class diagram for AbstractEntity](https://github.com/BSVogler/WurfelEngineSDK/wiki/AbstractEntity.png)
 They can be spawned to the map with the method `spawn(Point point)`
 
 ### Example
