@@ -23,7 +23,7 @@ Here is a list of the entities currently used by the engine.
 3. destruction decals
 4. not in use
 5. not in use
-6. not in use
+6. shadow
 7. not in use
 8. cursor
 9. cursor normal
