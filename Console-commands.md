@@ -1,4 +1,5 @@
------Commands
+The console can be opened by pressing the console Key ([[CVar]] `keyconsole` ) by default it is F1.
+
 * devtools, dev
 * editor (toggles the editor)
 * fullscreen
@@ -8,6 +9,5 @@
 * exit
 * menu
 * help
-* newmap (generates new map)
 
-For a list of Cvars look at [[CVar]]
+For a list of Console Variables look at [[CVar]]
