@@ -2,6 +2,10 @@ This guides were made using Netbeans 8 and uses Java 8.
 
 Wurfel Engine now uses Maven for dependencies. You can simply open the core folder with Netbeans to open WurfelEngine as a project. Then in your game you can add the engine project as a dependency or import the .jar file.
 
+In the project overview right click on _Libraries_ to add the dependencies.
+
+  ![Add Libraries Screenshot](https://github.com/BSVogler/WurfelEngineSDK/wiki/addLibraries.png)
+
 # Outdated
 
 ## Working with the engine source
