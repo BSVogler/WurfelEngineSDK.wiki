@@ -5,11 +5,8 @@ Example:
 `yourjarpassingargstoWE.jar -w 1920 -h 1080 -windowed -skipintro`
 
 # List of launch options
-`-fullscreen`,`-f`
-start in fullscreen
-
 `-windowed`
-launch in windowed mode
+launch in windowed mode, fullscreen is default.
 
 `-w <number>`
 set resolution width
