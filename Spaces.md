@@ -1,21 +1,24 @@
-In computer graphics several coordinate systems are used, called spaces. Here the conventions Wurfel Engine are presented.
+In computer graphics several coordinate systems are used, called spaces. Here the conventions Wurfel Engine uses are presented in sorted order.
 
-# Game
+# Model Space
+Not really used in Wurfel Engine
+
+# Game Space
 Internal game coordinates with independent X, Y and Z. Coordinate system origin at game world origin.
 
-y-down
+y axis faces down
 
-# View
-Isometric projection is applied: Y and Z share one axis and y is shortened by 2. Coordinate system origin at game world origin.
+# View Space
+Isometric projection of the camera is applied: Y and Z are projected on a shared axis and y is shortened by factor of 0.5. Coordinate system origin at game world origin. Usually in game engines the view space lays in the origin of the camera. In WE this happens in projection space.
 
-y-up
+y axis faces up
 
-# Projection
-When camera is applied. Zoom gets applied. Coordinate origin at camera center.
+# Projection Space
+When camera is applied. Zoom/scaling gets applied. Coordinate origin is at camera center.
 
-y-up
+y axis faces up
 
-# Screen
+# Screen Space
 The stuff on the screen. Coordinate origin bottom left of window.
 
-y-up
+y axis faces up
