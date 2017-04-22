@@ -8,8 +8,10 @@ Internal game coordinates with independent X, Y and Z. Coordinate system origin 
 
 y axis faces down
 
+The classes [Point](https://github.com/BSVogler/WurfelEngineSDK/blob/master/core/src/main/java/com/bombinggames/wurfelengine/core/map/Point.java) and [Coordinate](https://github.com/BSVogler/WurfelEngineSDK/blob/master/core/src/main/java/com/bombinggames/wurfelengine/core/map/Coordinate.java) work in this space.
+
 # View Space
-Isometric projection of the camera is applied: Y and Z are projected on a shared axis and y is shortened by factor of 0.5. Coordinate system origin at game world origin. Usually in game engines the view space lays in the origin of the camera. In WE this happens in projection space.
+Isometric projection of the camera is applied: Y and Z are projected on a shared axis Y and Y is shortened by factor of 0.5. Coordinate system origin at game world origin. Usually in game engines the view space lays in the origin of the camera. In WE this happens in projection space.
 
 y axis faces up
 
