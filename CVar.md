@@ -25,6 +25,11 @@ Cvars can be read ans set via the [[Console]]. You can use TAB to use the autoco
 * showMiniMapChunk <boolean>
 etc.
 
+Map Specific CVars
+* chunkBlocksX
+* chunkBlocksY
+* chunkBlocksZ
+
 For a full list look at the source code of the following files.
 * _com.bombinggames.wurfelengine.core.cvar.CVarSystemRoot_
 * _com.bombinggames.wurfelengine.core.cvar.CVarSystemMap_
