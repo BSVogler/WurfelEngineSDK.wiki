@@ -25,7 +25,7 @@ Cvars can be read ans set via the [[Console]]. You can use TAB to use the autoco
 * showMiniMapChunk <boolean>
 etc.
 
-Map Specific CVars
+### Map Specific CVars
 * chunkBlocksX
 * chunkBlocksY
 * chunkBlocksZ
