@@ -7,4 +7,4 @@ To change the dimensions of a chunk change the map [[CVars|CVar]]
 * chunkBlocksY
 * chunkBlocksZ
 
-To change the dimensions of a block the source file for the class RenderCell must be edited.
+To change the dimensions of a block the source file for the class com.bombinggames.wurfelengine.core.map.rendering.RenderCell must be edited.
