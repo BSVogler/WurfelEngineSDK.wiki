@@ -11,12 +11,13 @@ y axis faces down
 The classes [Point](https://github.com/BSVogler/WurfelEngineSDK/blob/master/core/src/main/java/com/bombinggames/wurfelengine/core/map/Point.java) and [Coordinate](https://github.com/BSVogler/WurfelEngineSDK/blob/master/core/src/main/java/com/bombinggames/wurfelengine/core/map/Coordinate.java) work in this space.
 
 # View Space
-Isometric projection of the camera is applied: Y and Z are projected on a shared axis Y and Y is shortened by factor of 0.5. Coordinate system origin at game world origin. Usually in game engines the view space lays in the origin of the camera. In WE this happens in projection space.
+Isometric projection of the camera is applied: Gamespace Y and Z are projected on a shared axis Y, and Y is shortened by factor of 0.5. Coordinate system origin at game world origin. Usually in game engines the view space origin is in the origin of the camera. In WE this happens in projection space.
 
 y axis faces up
 
 # Projection Space
-When camera is applied. Zoom/scaling gets applied. Coordinate origin is at camera center.
+The view space is transformed to projection space by applying camera specific transformation.
+The Zoom/scaling gets applied and the coordinate origin is moved to the camera center.
 
 y axis faces up
 
