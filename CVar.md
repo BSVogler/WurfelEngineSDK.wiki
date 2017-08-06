@@ -8,29 +8,49 @@ To access the cvars from code use
 ```java
 WE.getCVars()
 ```
+Example:
 Cvars can be read ans set via the [[Console]]. You can use TAB to use the autocomplete feature.
 
 # List of cvars
-* timespeed <float>
-* devmode <boolean>
-* limitfps <int>
-* lenormalmaprendering <boolean>
-* music <float>
-* sound <float>
-* MaxSprites <int>
-* CameraLeapRadius <int>
-* undohistorySize <int>
-* MaxDelta <float>
-* DevDebugRendering <boolean>
-* showMiniMapChunk <boolean>
-etc.
+Selected documented cvars. 
+For a full list look at the source code of the following files.
+* _[com.bombinggames.wurfelengine.core.cvar.CVarSystemRoot](https://github.com/BSVogler/WurfelEngineSDK/blob/master/core/src/main/java/com/bombinggames/wurfelengine/core/cvar/CVarSystemRoot.java)_
+* _[com.bombinggames.wurfelengine.core.cvar.CVarSystemMap](https://github.com/BSVogler/WurfelEngineSDK/blob/master/core/src/main/java/com/bombinggames/wurfelengine/core/cvar/CVarSystemMap.java)_
+* _[com.bombinggames.wurfelengine.core.cvar.CVarSystemSave](https://github.com/BSVogler/WurfelEngineSDK/blob/master/core/src/main/java/com/bombinggames/wurfelengine/core/cvar/CVarSystemSave.java)_
+
+## development
+* **devmode** `<boolean>` activates some debugging tools
+* **DevDebugRendering** `<boolean>` draw debug information like chunk outlines
+* **showMiniMapChunk** `<boolean>`
+
+## rendering
+* **lenormalmaprendering** `<boolean>` set the use of normal maps (le is a reference to the [[light engine]])
+* **clearBeforeRendering** `<boolean>` clear the screen before a redraw
+* **MaxSprites** `<int>`
+* **ambientOcclusion** `<float>` strength of the ambient occlusion. 0 is strong.
+* **depthSorter** `<int>` select a [[depth sorting]] algorithm
+* **depthbuffer** `<int>` 0 no depth buffer, 1 usual depth buffer, 2 depth peeling with two layers
+
+## Physics
+* **friction** `<float>` value is used for physics
+* **timespeed** `<float>` can be used to fasten or slow down the physics
+* **gravity** `<float>` the acceleration of the ground.
+
+## Engine
+* **music** `<float>` loudness between 0 and 1
+* **sound** `<float>` loudness between 0 and 1
+* **soundDecay** `<float>` how fast is the sound decaying based on distance
+* **CameraLeapRadius** `<int>`
+* **undohistorySize** `<int>` amount of steps in the undo history
+* **MaxDelta** `<float>` maximum delta value. limiting is useful when pausing the game
+* **limitfps** `<int>`
+* **numFramesAverageDelta** `<int>` the amount of frames which are used to averaging the delta time. No averaging with 1.
+* **mapMaxMemoryUseBytes** `<int>` 
+* **mapIndexSpaceSize** `<int>` 
+* **lastConsoleCommand** `<String>` 
+* **loadedMap** `<String>` name
 
 ### Map Specific CVars
-* chunkBlocksX
-* chunkBlocksY
-* chunkBlocksZ
-
-For a full list look at the source code of the following files.
-* _com.bombinggames.wurfelengine.core.cvar.CVarSystemRoot_
-* _com.bombinggames.wurfelengine.core.cvar.CVarSystemMap_
-* _com.bombinggames.wurfelengine.core.cvar.CVarSystemSave_
+* **chunkBlocksX** `<int>`
+* **chunkBlocksY** `<int>`
+* **chunkBlocksZ** `<int>`
