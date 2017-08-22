@@ -22,9 +22,9 @@ Here is a list of the entities currently used by the engine.
 2. not in use
 3. destruction decals
 4. not in use
-5. not in use
+5. benchmark ball
 6. shadow
-7. not in use
+7. sprites on the ground like gras and stones
 8. cursor
 9. cursor normal
 
