@@ -1,4 +1,4 @@
-This article is an abridgement of my bachelor thesis. Sorting the sprites is non-trivial task with 3 dimensions.
+This article is an abridgement of [my bachelor thesis (German)](http://benediktsvogler.com/downloads/Effizientes%20Rendering%20einer%20isometrischen%20Blockwelt.pdf). Sorting the sprites is non-trivial task with 3 dimensions.
 I recommend topological sort or dual depth peeling.
 CPU and gnu based algorithms can be combined but this is not recommended as this used more resources without an improvement of the image.
 
