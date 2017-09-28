@@ -33,8 +33,8 @@ For a full list look at the source code of the following files.
 * **clearBeforeRendering** `<boolean>` clear the screen before a redraw
 * **MaxSprites** `<int>`
 * **ambientOcclusion** `<float>` strength of the ambient occlusion. 0 is strong.
-* **depthSorter** `<int>` select a [[depth sorting]] algorithm
-* **depthbuffer** `<int>` 0 no depth buffer, 1 usual depth buffer, 2 depth peeling with two layers
+* **depthSorter** `<int>` select a cpu-based [[depth sorting]] algorithm
+* **depthbuffer** `<int>` select a gpu-based [[depth sorting]] algorithm
 
 ## Physics
 * **friction** `<float>` value is used for physics
