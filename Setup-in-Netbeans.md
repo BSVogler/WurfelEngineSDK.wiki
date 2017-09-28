@@ -1,4 +1,4 @@
-This guides were made using Netbeans 8.2 and Java 8.
+This guides was made using Netbeans 8.2 and Java 8.
 
 Wurfel Engine now uses Maven for dependencies. With NetBeans you can simply open a project and then select the _core_ folder to open WurfelEngine as a project. The needed dependencies are then downloaded.
 
