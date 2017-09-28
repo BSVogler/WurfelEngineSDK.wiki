@@ -1,18 +1,15 @@
-This guides were made using Netbeans 8.2 and Java 8.
+This guides was made using Netbeans 8.2 and Java 8.
 
-Wurfel Engine now uses Maven for dependencies. With NetBeans you can simply open a project and then select the _core_ folder to open WurfelEngine as a project. The needed dependencies are then downloaded.
+Wurfel Engine now uses Maven for dependencies. You need to have to have the maven plug-in for Netbeans installed. With NetBeans you can simply use the _open project…_ dialog and then select the _core_ folder to open the WurfelEngine as a maven project. The needed dependencies are then downloaded.
 
-Then in your game project you can add the engine project as a dependency.
-If you don't want to work with the engine's source code you can import the _WurfelEngineWithDependencies.jar_ file. This file contains the compiled sources.
+Then in your maven game project you can add the engine project as a dependency.
 
-In the project overview right click on _Libraries_ to add the dependencies.
+If you don't want to work with the engine's source code or maven you can import the _WurfelEngineWithDependencies.jar_ file. This file contains the compiled sources. In the project overview right click on _Libraries_ to add the dependencies.
 
   ![Add Libraries Screenshot](https://github.com/BSVogler/WurfelEngineSDK/wiki/addLibraries.png)
 
-# Outdated
-
-## Working with the engine source
-During game development you probably have to change the engine in some ways. Therefore I advice to use this setup. For simple setups the other setup may fit better.
+## Working with the engine source without maven
+During game development you probably have to modify the engine in some ways. Therefore I advice to use this setup. For simple setups the other setup may fit better.
 
 ### Setup Wurfel Engine
 1. Create New Project -> Java -> Java Application
@@ -35,7 +32,7 @@ During game development you probably have to change the engine in some ways. The
     * gdx.jar
 
 ## Simple setup
-**If you just want to make games and don't want to change the engine for your needs choose this guide.**
+**If you just want to make games and don't want to modify the engine for your needs choose this guide.**
 This will not include the source code of Wurfel Engine.
 
 1. Create New Project -> Java -> Java Application
@@ -44,6 +41,7 @@ This will not include the source code of Wurfel Engine.
 3. In the project overview right click on Libraries.
 
   ![Add Libraries Screenshot](https://github.com/BSVogler/WurfelEngineSDK/wiki/addLibraries.png)
+
 4. Add WurfelEngine.jar and the libGDX .jar files. They should be:
     * gdx-controllers-desktop-natives.jar
     * gdx-controllers-desktop.jar

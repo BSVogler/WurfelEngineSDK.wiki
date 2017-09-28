@@ -1,18 +1,23 @@
+Cvars are used for configuration of the engine and storing permanent information.
+
 The cvars are separated in three layers:
 
 1. Engine Layer : Dependent on the loaded game
 2. Map Layer: Dependent on the loaded map
 3. Save Layer: Dependent on the loaded save
 
+Depending of the layer the cvars are saved in the [[working directory]] folder, the map folder or the save folder. The default suffix is _.wecvars_.
+
 To access the cvars from code use
 ```java
 WE.getCVars()
 ```
-Example:
-Cvars can be read ans set via the [[Console]]. You can use TAB to use the autocomplete feature.
+[Javadoc](http://bsvogler.github.io/WurfelEngineSDK/com/bombinggames/wurfelengine/WE.html#getCVars--) 
+
+During runtime cvars can be read and set via the [[Console]]. You can use TAB to use the autocompletion feature. It is possible to [register cvars](http://bsvogler.github.io/WurfelEngineSDK/com/bombinggames/wurfelengine/core/cvar/AbstractCVarSystem.html#register-com.bombinggames.wurfelengine.core.cvar.CVar-java.lang.String-) in custom games.
 
 # List of cvars
-Selected documented cvars. 
+This is a list of selected cvars. 
 For a full list look at the source code of the following files.
 * _[com.bombinggames.wurfelengine.core.cvar.CVarSystemRoot](https://github.com/BSVogler/WurfelEngineSDK/blob/master/core/src/main/java/com/bombinggames/wurfelengine/core/cvar/CVarSystemRoot.java)_
 * _[com.bombinggames.wurfelengine.core.cvar.CVarSystemMap](https://github.com/BSVogler/WurfelEngineSDK/blob/master/core/src/main/java/com/bombinggames/wurfelengine/core/cvar/CVarSystemMap.java)_
