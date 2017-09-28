@@ -2,7 +2,7 @@ If you want to understand the engine the article on the [[architecture]] may be 
 
 If you are using NetBeans IDE you can directly skip to this guides: [[Setup in NetBeans]]
 
-## How to develop a game using Wurfel Engine SDK (v1.7)
+## How to develop a game using Wurfel Engine SDK (v1.8)
 1. Download the Wurfel Engine SDK.
 2. Include the core folder as a maven dependency or if you don't want to work with maven (not recommended) include "WurfelEngine.jar" and the libGDX jars as libraries.
 3. Most games show some main menu after launch. Therefore your main class should look like this:
