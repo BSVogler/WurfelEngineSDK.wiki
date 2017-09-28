@@ -4,11 +4,11 @@ If you are using NetBeans IDE you can directly skip to this guides: [[Setup in N
 
 ## How to develop a game using Wurfel Engine SDK (v1.7)
 1. Download the Wurfel Engine SDK.
-2. Include "WurfelEngine.jar" and the libGDX jars as libraries.
-3. Your main class should look like this (if you start with a BasicMainMenu):
+2. Include the core folder as a maven dependency or if you don't want to work with maven (not recommended) include "WurfelEngine.jar" and the libGDX jars as libraries.
+3. Most games show some main menu after launch. Therefore your main class should look like this:
 
-  ```java
-  public static void main(String[] args) {
+    ```java
+    public static void main(String[] args) {
         WorkingDirectory.setApplicationName("NameOfYourGame");
         
         BasicMenuItem[] menuItems = new BasicMenuItem[]{
@@ -19,27 +19,18 @@ If you are using NetBeans IDE you can directly skip to this guides: [[Setup in N
         
         WE.setMainMenu(new BasicMainMenu(menuItems));
         WE.launch("NameOfYourGame - Made with Wurfel Engine V" + WE.VERSION, args);  
-}
-```
-This code is similar to the one used in the class `com.bombinggames.wurfelengine.DesktopLauncher`.
+    }
+    ```
+    This code is similar to the one used in the class `com.bombinggames.wurfelengine.DesktopLauncher`. You can of course use your own main menu.
 
-4. Programm your own [[Controller]] (game data & logic) and [[View]] (rendering, interface) as your starting point to your game.
+4. Programm a custom [[Controller]] (game data and logic) and [[View]] (rendering, interface) as the game managers of your game.
 
-  Your Controller must extend `com.bombinggames.wurfelengine.core.Controller` and your view the `com.bombinggames.wurfelengine.core.GameView`
+    Your Controller must extend `com.bombinggames.wurfelengine.core.Controller` and your view the `com.bombinggames.wurfelengine.core.GameView`
 
-  Extended explanation of this step: [[How to build a custom game]]
+    Extended explanation of this step: [[How to build a custom game]]
 
 5. Optional: Change the engine configuration by modifying [[Cvars|CVar]]
 6. Optional: Make your own [[main menu]] by replacing the BasicMainMenu.
-
-## How to use your own main menu.
-Programm your own [[main menu]] (start by extending from [AbstractMainMenu.html](http://wurfelengine.net/javadoc/com/bombinggames/wurfelengine/core/AbstractMainMenu.html)) and pass it to the engine like this:
-```java
-public static void main(String[] args) {
-    WE.setMainMenu(new CustomMainMenuScreen());
-    WE.launch("NameOfYourGame - Made with WE V" + WE.VERSION, args);  
-}
-```
 
 ## How to use it on Android (experimental)
 [[Running the Wurfel Engine on Android]]
