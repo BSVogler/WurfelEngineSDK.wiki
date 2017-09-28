@@ -1,8 +1,14 @@
-If you want to use custom [[blocks|Block]] you must _register_ them first. Wurfel Engine expects that every block has an unique id.
+If you want to use custom [[blocks|Block]] you need to override the class _[CustomBlocks](http://bsvogler.github.io/WurfelEngineSDK/com/bombinggames/wurfelengine/core/map/BlockConfig.html)_ and set it [to the maps](http://bsvogler.github.io/WurfelEngineSDK/com/bombinggames/wurfelengine/core/map/Map.html#setBlockConfig-com.bombinggames.wurfelengine.core.map.CustomBlocks-).
 
-For that you need a class implementing _[BlockFactory](http://wurfelengine.net/javadoc/com/BombingGames/WurfelEngine/Core/Gameobjects/BlockFactory.html)_. 
+```java
+CustomBlocks customBlocks = new YourCustomBlocks();
+Map.setBlockConfig(customBlocks);
+```
 
-## Example
+Wurfel Engine expects that every block type has a unique id or a different value.
+
+
+## Outdated Example
 ```java
 @Override
 public Block produce(int id, int value, Coordinate coords) {
