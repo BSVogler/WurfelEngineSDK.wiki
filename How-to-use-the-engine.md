@@ -1,11 +1,16 @@
+## Warning
+Making games is hard. A game engine makes development a lot easier. You don't need to think a lot about the rendering, low-level-architecture etc. but you still need to be able to program on an advanced level. For this engine you need Java.
+
 If you want to understand the engine the article on the [[architecture]] may be helpful.
 
 If you are using NetBeans IDE you can directly skip to this guides: [[Setup in NetBeans]]
 
 ## How to develop a game using Wurfel Engine SDK (v1.8)
+It is recommended to use an [IDE](https://en.wikipedia.org/wiki/Integrated_development_environment) like Netbeans or IntelliJ IDEA.
+
 1. Download the Wurfel Engine SDK.
-2. Include the core folder as a maven dependency or if you don't want to work with maven (not recommended) include "WurfelEngine.jar" and the libGDX jars as libraries.
-3. Most games show some main menu after launch. Therefore your main class should look like this:
+2. Programming the engine needs the engine as library include. Therefore either include the _/core/_ folder as a [Maven](https://maven.apache.org) dependency or if you don't want to work with maven (not recommended) include "WurfelEngine.jar" and the libGDX jars as libraries.
+3. Most games show some main menu after launch. We also want to add a simple main menu. Therefore your main class should look like this:
 
     ```java
     public static void main(String[] args) {
