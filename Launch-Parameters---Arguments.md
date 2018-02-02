@@ -2,7 +2,7 @@ Here is a list of launch options.
 
 Example:
 
-`yourjarpassingargstoWE.jar -w 1920 -h 1080 -windowed -skipintro`
+‘yourjarpassingargstoWE.jar --width 1920 --height 1080 --windowed --skipintro`
 
 # List of launch options
 ‘--windowed`
