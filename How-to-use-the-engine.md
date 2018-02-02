@@ -28,7 +28,14 @@ It is recommended to use an [IDE](https://en.wikipedia.org/wiki/Integrated_devel
     ```
     This code is similar to the one used in the class `com.bombinggames.wurfelengine.DesktopLauncher`. You can of course use your own main menu.
 
-4. Programm a custom [[Controller]] (game data and logic) and [[View]] (rendering, interface) as the game managers of your game.
+    If you don't want a main menu the game screen can be set directly after loading. See the next step for an explanation of the view and controller.
+    ```java
+    WE.addPostLaunchCommands(() -> {
+        WE.initAndStartGame(new CustomLoading(), new GameController(), new GameView());
+    });
+    ```
+
+4. Programm a custom [[Controller]] (game data and logic) and [[View]] (rendering, interface).
 
     Your Controller must extend `com.bombinggames.wurfelengine.core.Controller` and your view the `com.bombinggames.wurfelengine.core.GameView`
 
