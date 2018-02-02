@@ -5,17 +5,20 @@ Example:
 `yourjarpassingargstoWE.jar -w 1920 -h 1080 -windowed -skipintro`
 
 # List of launch options
-`-windowed`
+‘--windowed`
 launch in windowed mode, fullscreen is default.
 
-`-w <number>`
+`--width <number>`
 set resolution width
 
-`-h <number>`
+`--height <number>`
 set resolution height
 
-`-skipintro`
+`--skipintro`
 skip the Wurfel Engine intro
 
-`-v`
+‘-v‘,‘-V‘ or "–-version"
 outputs the version of the engine then quits
+
+‘–-headless‘
+Starts the engine without a window. Can be used for unit testing or server mode.
