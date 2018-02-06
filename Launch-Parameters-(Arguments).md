@@ -20,7 +20,7 @@ skip the Wurfel Engine intro
 `--skipmenu`
 skips loading the main menu
 
-`-v`,`-V‘` or `–-version`
+`-v`,`-V` or `–-version`
 outputs the version of the engine then quits
 
 `–-headless`
