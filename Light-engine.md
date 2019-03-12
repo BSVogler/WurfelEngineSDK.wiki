@@ -7,7 +7,7 @@ The Light Engine (LE) is in the package "com.bombinggames.wurfelengine.core.ligh
 To simulate a day-night cycle there are two global light sources: sun and moon.
 
 ## Local Light Sources
-When you want to have local lights e.g. a torch you can use the interface > `Coordinate.addLight(GameView view, Side side, int vertex, com.badlogic.gdx.graphics.Color color)`
+When you want to have local lights e.g. a torch you can use the interface `Coordinate.addLight(GameView view, Side side, int vertex, com.badlogic.gdx.graphics.Color color)`
 
 [Javadoc](http://wurfelengine.net/javadoc/com/bombinggames/wurfelengine/core/map/Coordinate.html#addLight-com.bombinggames.wurfelengine.core.GameView-com.bombinggames.wurfelengine.core.gameobjects.Side-int-com.badlogic.gdx.graphics.Color-)
 
