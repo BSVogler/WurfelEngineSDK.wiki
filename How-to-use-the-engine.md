@@ -1,5 +1,5 @@
 ## Warning
-Making games is hard. A game engine makes development a lot easier. You don't need to think a lot about the rendering, low-level-architecture etc. but you still need to be able to program on an advanced level. For this engine you need Java.
+Making games is hard. A game engine makes development a lot easier. You don't need to think a lot about the rendering, low-level-architecture, etc. but you still need to be able to program on an advanced level. For this engine you need Java.
 
 If you want to understand the engine the article on the [[architecture]] may be helpful.
 
